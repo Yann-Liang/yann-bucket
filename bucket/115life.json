@@ -1,0 +1,30 @@
+{
+    "version": "37.3.3",
+    "description": "115生活 - 115云存储服务的桌面客户端",
+    "homepage": "https://115.com/",
+    "license": "Freeware",
+    "architecture": {
+        "64bit": {
+            "url": "https://down.115.com/client/115pc/win/115Life_37.3.3_x64.exe",
+            "hash": "bd700ba6e3bf3fbfa015296e94268ed43e9ad78317bed11a686c6345621a3137"
+        }
+    },
+    "innosetup": true,
+    "shortcuts": [
+        [
+            "Life115.exe",
+            "115Life"
+        ]
+    ],
+    "checkver": {
+        "url": "https://appversion.115.com/1/web/1.0/api/getOneVerson?app_os=72",
+        "jsonpath": "$.data.version_code"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://down.115.com/client/115pc/win/115Life_$version_x64.exe"
+            }
+        }
+    }
+}
