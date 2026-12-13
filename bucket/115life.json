@@ -10,6 +10,12 @@
         }
     },
     "innosetup": true,
+    "bin": [
+        [
+            "Life115.exe",
+            "115life"
+        ]
+    ],
     "shortcuts": [
         [
             "Life115.exe",
